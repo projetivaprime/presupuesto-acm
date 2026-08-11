@@ -1,0 +1,16 @@
+{
+  "name": "Calculadora de Presupuesto ACM — Igospel Print",
+  "short_name": "Presupuesto ACM",
+  "description": "Calculadora de presupuestos de fachadas en ACM con junta seca — Igospel Print",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#12141A",
+  "theme_color": "#EE7D00",
+  "orientation": "any",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
